@@ -1,0 +1,145 @@
+:: StoryTitle
+Untitled Story
+
+
+:: StoryData
+{
+  "ifid": "5E7FD25C-EE0A-4031-B978-94569BA6605F",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "start",
+  "zoom": 1
+}
+
+
+:: 1 {"position":"625,275","size":"100,100"}
+夜市裡面      目前金錢：(print: $hp)
+
+左邊是臭豆腐攤位
+右邊是滷肉飯攤位
+
+
+
+你要購買嗎
+
+[[看看右邊的滷肉飯攤位->2]]
+[[前進->3]]
+[[看看左邊的臭豆腐攤位->10]]
+
+
+
+:: 10 {"position":"625,400","size":"100,100"}
+臭豆腐30元   目前金錢：(print: $hp)
+
+<img  src="https://raw.githubusercontent.com/s111012315-dotcom/-1/799dba00389dac7ac5a2a84761f19ed18b1b8091/%E5%A4%9C%E5%B8%82/c3ca7ea81315f49c.jpg" alt="臭豆腐" width="600">
+
+你要購買嗎
+
+[[看看右邊的滷肉飯攤位->2]]
+[[購買->11]]
+
+
+:: 11 {"position":"675,550","size":"100,100"}
+(set: $hp to $hp -30)
+謝謝惠顧!              目前金錢：(print: $hp)
+
+[[繼續逛夜市->1]]
+
+
+:: 2 {"position":"850,375","size":"100,100"}
+滷肉飯30元             目前金錢：(print: $hp)               
+
+<img  src="https://raw.githubusercontent.com/s111012315-dotcom/-1/799dba00389dac7ac5a2a84761f19ed18b1b8091/%E5%A4%9C%E5%B8%82/images.jpg" alt="魯肉飯" width="600">
+
+
+
+你要購買嗎
+
+[[左邊的臭豆腐攤位->1]]
+[[前進->3]]
+[[購買滷肉飯->4]]
+
+
+
+:: 3 {"position":"400,300","size":"100,100"}
+你往前走了走，看到第二個攤位。          目前金錢：(print: $hp)
+
+<img src="https://raw.githubusercontent.com/s111012315-dotcom/-1/799dba00389dac7ac5a2a84761f19ed18b1b8091/%E5%A4%9C%E5%B8%82/nm_Keelung.jpg" alt="夜市" width="600">
+
+[[再次前進->8]]
+[[看看左邊的鹹酥雞攤位->5]]
+[[看看右邊的雞蛋糕攤位->6]]
+
+
+
+:: 4 {"position":"825,550","size":"100,100"}
+(set: $hp to $hp -30)
+謝謝惠顧!              目前金錢：(print: $hp)
+
+[[繼續逛夜市->1]]
+
+
+:: 5 {"position":"400,525","size":"100,100"}
+鹹酥雞一包30元              目前金錢：(print: $hp)
+
+<img src="https://raw.githubusercontent.com/s111012315-dotcom/-1/799dba00389dac7ac5a2a84761f19ed18b1b8091/%E5%A4%9C%E5%B8%82/e7d588ef85c649b6.jpg" alt="鹹酥雞" width="600">
+
+你要購買嗎
+
+[[看看右邊的雞蛋糕攤位->6]]
+[[前進->8]]
+[[購買鹹酥雞->7]]
+
+
+
+:: 6 {"position":"525,525","size":"100,100"}
+雞蛋糕一包45元                   目前金錢：(print: $hp)
+
+<img src="https://raw.githubusercontent.com/s111012315-dotcom/-1/799dba00389dac7ac5a2a84761f19ed18b1b8091/%E5%A4%9C%E5%B8%82/A.jpg" alt="雞蛋糕" width="600">
+
+你要購買嗎
+
+[[看看左邊的鹹酥雞攤位->5]]
+[[前進->8]]
+[[購買雞蛋糕->9]]
+
+
+
+:: 7 {"position":"400,650","size":"100,100"}
+(set: $hp to $hp -30)
+謝謝惠顧!!           目前金錢：(print: $hp)
+
+[[繼續逛夜市->3]]
+
+
+:: 8 {"position":"275,525","size":"100,100"}
+你逛完夜市了。        目前金錢：(print: $hp)
+
+[[END]]
+
+
+:: 9 {"position":"525,650","size":"100,100"}
+(set: $hp to $hp -45)
+
+謝謝惠顧  !  !         目前金錢：(print: $hp)
+
+[[繼續逛夜市->3]]
+
+
+:: END {"position":"275,650","size":"100,100"}
+結束拉
+
+[[回到開頭->start]]
+
+
+:: start {"position":"650,125","size":"100,100"}
+(set: $hp to 1000)
+你可以開始逛夜市了     目前金錢：(print: $hp)
+
+<img src="https://raw.githubusercontent.com/s111012315-dotcom/-1/799dba00389dac7ac5a2a84761f19ed18b1b8091/%E5%A4%9C%E5%B8%82/nm_Keelung.jpg" alt="夜市" width="600">
+
+[[前進->1]]
+
+
+
+
